@@ -55,16 +55,16 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
     <header>
       <div>
         <h1>Virumaa Õhuruumi Kuvar</h1>
-        <div class="sub">Kehtivad NOTAM-id · staatused 18.12.2026 09:20 EET · andmed BRIEFING-20261218-40 (JSON ja HTML 09:00)</div>
+        <div class="sub">Kehtivad NOTAM-id · staatused 19.12.2026 09:05 EET · andmed BRIEFING-20261219-39 (JSON 08:45)</div>
       </div>
       <div class="clock"><span id="clk">--:--:--</span><small id="dt">--</small></div>
     </header>
     <div class="alertline crit" id="stale" style="font-weight:600" hidden></div>
-    <div class="alertline warn">⚠ 19.12 08:50 EET ajastatud uuendus ebaõnnestus: EANS-i andmeid ei saadud (PROVENANCE_REQUIRED). Leht näitab 18.12 09:00 EET andmeid (BRIEFING-20261218-40), staatused ja 'TÄNA' märked on eilsed (nt EED14 A/3544 algab 19.12 09:00, EER15 ja EETSA20 aknad on möödas). Kontrolli NOTAM-e aim.eans.ee lehelt.</div>
+    <div class="alertline warn">ℹ Andmed 19.12 08:45 EET, BRIEFING-20261219-39 (JSON täielikult). HTML oli eilne, ristkontroll puudub. Uus: A/3665 Narva valgusshow. EER15, EETSA20, EER2665, EED14 A/3576 ei esine täna. A/3575 (EED14 21.–22.12) puudub, vajab kontrolli.</div>
 
     <div class="lanes">
       <section class="lane">
-        <div class="lane-head"><h2>Ida-Virumaa</h2><span class="count">10</span></div>
+        <div class="lane-head"><h2>Ida-Virumaa</h2><span class="count">11</span></div>
         <div class="viewwin"><div class="stack" data-auto>
           <article class="card compact">
             <div class="top"><div><div class="area">Viru · EED26</div><div class="num">A/3406/2026</div></div><span class="statuschip">aktiivne kuni 21:59</span></div>
@@ -106,69 +106,29 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
             <div class="top"><div><div class="area">Kiviõli–Sonda kant · EER26214UA</div><div class="num">A/3432/2026</div></div><span class="statuschip">aktiivne</span></div>
             <div class="rows"><div class="row-item">SFC – 400 ft / 0 – 122 m AGL</div><div class="row-item">30.11.2026–01.03.2027 01:59</div><div class="row-item">Droonioperaator, +372 5697 6530</div></div>
           </article>
+          <article class="card soon compact">
+            <div class="top"><div><div class="area">Narva valgusshow (laser) <span class="newtag">★ uus</span></div><div class="num">A/3665/2026</div></div><span class="statuschip soon">algab täna 15:00</span></div>
+            <div class="rows"><div class="row-item">SFC – FL490 (~0 – 14935 m, standardrõhk)</div><div class="row-item">19.–27.12.2026, iga päev 15:00–20:00</div><div class="row-item">Erasündmuse korraldaja, kontakt tekstis puudub</div></div>
+            <div class="schedblock"><span class="today">19.12 15:00–20:00 (TÄNA)</span><br>20.–27.12 15:00–20:00</div>
+          </article>
         </div></div>
       </section>
 
       <section class="lane">
-        <div class="lane-head"><h2>Lääne-Virumaa</h2><span class="count">12</span></div>
+        <div class="lane-head"><h2>Lääne-Virumaa</h2><span class="count">3</span></div>
         <div class="viewwin"><div class="stack" data-auto>
-          <article class="card end compact">
-            <div class="top"><div><div class="area">EER15D <span class="newtag">★ uus number</span></div><div class="num">A/3649/2026</div></div><span class="statuschip end">aktiivne kuni 11:00 · lõpeb 13:50</span></div>
-            <div class="rows"><div class="row-item">SFC – FL095 (~0 – 2896 m, standardrõhk)</div><div class="row-item">17.–18.12.2026</div><div class="row-item">+372 717 3701</div></div>
-            <div class="schedblock">17.12 12:20–15:00<br><span class="today">18.12 09:00–11:00, 12:20–13:50 (TÄNA)</span></div>
-          </article>
-          <article class="card end compact">
-            <div class="top"><div><div class="area">EER15E <span class="newtag">★ uus number</span></div><div class="num">A/3645/2026</div></div><span class="statuschip end">aktiivne kuni 11:00 · lõpeb 13:50</span></div>
-            <div class="rows"><div class="row-item">SFC – FL095 (~0 – 2896 m, standardrõhk)</div><div class="row-item">17.–18.12.2026</div><div class="row-item">+372 717 3701</div></div>
-            <div class="schedblock">17.12 12:20–13:50<br><span class="today">18.12 09:00–11:00, 12:20–13:50 (TÄNA)</span></div>
-          </article>
-          <article class="card end compact">
-            <div class="top"><div><div class="area">EER15G <span class="newtag">★ uus number</span></div><div class="num">A/3647/2026</div></div><span class="statuschip end">aktiivne kuni 11:00 · lõpeb 13:50</span></div>
-            <div class="rows"><div class="row-item">SFC – FL095 (~0 – 2896 m, standardrõhk)</div><div class="row-item">17.–18.12.2026</div><div class="row-item">+372 717 3701</div></div>
-            <div class="schedblock">17.12 12:20–13:50<br><span class="today">18.12 09:00–11:00, 12:20–13:50 (TÄNA)</span></div>
-          </article>
-          <article class="card end compact">
-            <div class="top"><div><div class="area">EER15F ülemine kiht <span class="newtag">★ uus</span></div><div class="num">A/3650/2026</div></div><span class="statuschip end">aktiivne kuni 11:00 · lõpeb täna</span></div>
-            <div class="rows"><div class="row-item">4000 ft AMSL – FL095 (1219 – ~2896 m)</div><div class="row-item">18.12.2026</div><div class="row-item">+372 717 3701</div></div>
-            <div class="schedblock"><span class="today">18.12 09:00–11:00 (TÄNA)</span></div>
-          </article>
-          <article class="card end compact">
-            <div class="top"><div><div class="area">EER15F alumine kiht</div><div class="num">A/3589/2026</div></div><span class="statuschip end">aktiivne kuni 12:19 · lõpeb täna</span></div>
-            <div class="rows"><div class="row-item">SFC – 4000 ft / 0 – 1219 m AMSL</div><div class="row-item">14.–18.12.2026</div><div class="row-item">+372 5885 9398</div></div>
-            <div class="schedblock"><span class="today">18.12 09:00–12:19 (TÄNA)</span></div>
-          </article>
-          <article class="card soon compact">
-            <div class="top"><div><div class="area">EER15F sisenemisluba</div><div class="num">A/3588/2026</div></div><span class="statuschip soon">algab täna 12:20</span></div>
-            <div class="rows"><div class="row-item">SFC – FL095 (~0 – 2896 m, standardrõhk)</div><div class="row-item">14.–18.12.2026</div><div class="row-item">+372 717 3701</div></div>
-            <div class="schedblock"><span class="today">18.12 12:20–13:50 (TÄNA)</span></div>
-          </article>
-          <article class="card end compact">
-            <div class="top"><div><div class="area">Tapa · EER2665</div><div class="num">A/3540/2026</div></div><span class="statuschip end">aktiivne kuni 15:59 · lõpeb täna</span></div>
-            <div class="rows"><div class="row-item">SFC – 5200 ft / 0 – 1585 m AMSL</div><div class="row-item">17.–18.12.2026</div><div class="row-item">Haldaja tekstis täpsustamata, +372 5336 4220</div></div>
-            <div class="schedblock"><span class="today">18.12 09:00–15:59 (TÄNA)</span></div>
-          </article>
-          <article class="card end compact">
-            <div class="top"><div><div class="area">EETSA20 (rannikuala)</div><div class="num">A/3193/2026</div></div><span class="statuschip end">aktiivne kuni 14:00 · lõpeb täna</span></div>
-            <div class="rows"><div class="row-item">SFC – FL175 (~0 – 5334 m, standardrõhk)</div><div class="row-item">14.–18.12.2026</div><div class="row-item">+372 5301 5772 / +372 5693 3637</div></div>
-            <div class="schedblock"><span class="today">18.12 08:00–14:00 (TÄNA)</span></div>
-          </article>
-          <article class="card end compact">
-            <div class="top"><div><div class="area">Tapa 2 · EED14</div><div class="num">A/3576/2026</div></div><span class="statuschip end">aktiivne kuni 16:59 · lõpeb täna</span></div>
-            <div class="rows"><div class="row-item">SFC – 7500 ft / 0 – 2286 m AMSL</div><div class="row-item">17.–18.12.2026</div><div class="row-item">Kaitsevägi, +372 5326 4560</div></div>
-            <div class="schedblock"><span class="today">17.12 08:00 – 18.12 16:59 (TÄNA)</span></div>
-          </article>
-          <article class="card soon compact">
-            <div class="top"><div><div class="area">Tapa 2 · EED14 <span class="newtag">★ tagasi andmestikus</span></div><div class="num">A/3544/2026</div></div><span class="statuschip soon">algab homme 09:00</span></div>
+          <article class="card compact">
+            <div class="top"><div><div class="area">EED14 (Tapa 2)</div><div class="num">A/3544/2026</div></div><span class="statuschip">aktiivne kuni 20.12 16:59</span></div>
             <div class="rows"><div class="row-item">SFC – 9200 ft / 0 – 2804 m AMSL</div><div class="row-item">15.–20.12.2026</div><div class="row-item">Kaitsevägi, +372 5326 4560</div></div>
-            <div class="schedblock">19.12 09:00 – 20.12 16:59 (katkematu)</div>
+            <div class="schedblock"><span class="today">19.12 09:00 – 20.12 16:59 (katkematu)</span></div>
           </article>
           <article class="card compact">
-            <div class="top"><div><div class="area">Rutja · EED8</div><div class="num">A/3507/2026</div></div><span class="statuschip">aktiivne kuni 17:00</span></div>
+            <div class="top"><div><div class="area">EED8 (Rutja)</div><div class="num">A/3507/2026</div></div><span class="statuschip">aktiivne kuni 17:00</span></div>
             <div class="rows"><div class="row-item">SFC – 2200 ft / 0 – 671 m AMSL</div><div class="row-item">03.–21.12.2026</div><div class="row-item">Kaitsevägi, kontakt tekstis puudub</div></div>
-            <div class="schedblock"><span class="today">18.12 08:00–17:00 (TÄNA)</span><br>19.–21.12 08:00–17:00</div>
+            <div class="schedblock"><span class="today">19.12 08:00–17:00 (TÄNA)</span><br>20.–21.12 08:00–17:00</div>
           </article>
           <article class="card compact">
-            <div class="top"><div><div class="area">Tapa 1 · EED13</div><div class="num">A/3405/2026</div></div><span class="statuschip">aktiivne kuni 21:59</span></div>
+            <div class="top"><div><div class="area">EED13 (Tapa 1)</div><div class="num">A/3405/2026</div></div><span class="statuschip">aktiivne kuni 21:59</span></div>
             <div class="rows"><div class="row-item">SFC – 2400 ft / 0 – 732 m AMSL</div><div class="row-item">01.–31.12.2026, iga päev 08:00–21:59</div><div class="row-item">Kaitsevägi, +372 5326 4560 (tuletatud)</div></div>
           </article>
         </div></div>
@@ -178,8 +138,8 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
         <div class="lane-head"><h2>Väljajäetud</h2><span class="count">5</span></div>
         <div class="viewwin"><div class="stack" data-auto>
           <article class="card excluded compact">
-            <div class="top"><div><div class="area">EED2007 / EED25 / EED17 / EER2508</div></div><span class="statuschip excluded">loomulikult lõppenud</span></div>
-            <div class="exc-reason">Tsüklid lõppesid või ei esine täna HTML-is (18.12).</div>
+            <div class="top"><div><div class="area">EER15 / EETSA20 / EER2665 / EED17 / EER2508 / EED25</div></div><span class="statuschip excluded">loomulikult lõppenud</span></div>
+            <div class="exc-reason">EER15D/E/F/G, EETSA20, EER2665, EED14 A/3576, EED17, EER2508, EED25 ei esine täna JSON-is (aknad lõppesid 18.12 või tsükkel ei aktiveeru).</div>
           </article>
           <article class="card excluded compact">
             <div class="top"><div><div class="area">EER2615</div><div class="num">A/2843/2026</div></div><span class="statuschip excluded">välja jäetud</span></div>
@@ -195,7 +155,7 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
           </article>
           <article class="card excluded compact">
             <div class="top"><div><div class="area">Lõuna/Lääne/Harju/Järva klaster</div></div><span class="statuschip excluded">välja jäetud</span></div>
-            <div class="exc-reason">Tartu AFIS, EER26169UA/26174UA/26216UA, EED5 (Kiltsi), EED37 (Humala), EED36 (Eivere), EED4, EER2156UA, EER2673, EED20, EED10, EER2650, EER2529, EER26208UA, EER2552, EER2427, EER2406B, EER26175UA, EER26193UA, EER26206UA, EER26167UA, EED2/4/16, Harju/Kuressaare kraanad jt — bbox-ist väljas.</div>
+            <div class="exc-reason">Viimsi valgusshow (A/3667), Tartu AFIS, EER26169UA/26174UA/26216UA, EED5 (Kiltsi), EED37 (Humala), EED36 (Eivere), EED4, EER2156UA, EER2673, EED20, EED10, EER2650, EER2529, EER26208UA, EER2552, EER2427, EER2406B, EER26175UA, EER26193UA, EER26206UA, EER26167UA, EED2/4/16, Harju/Kuressaare kraanad jt — bbox-ist väljas.</div>
           </article>
         </div></div>
       </section>
@@ -203,7 +163,7 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
 
     <footer>
       <span>Automaatne värskendus 10 min · järgmine: <span id="cd">--:--</span></span>
-      <span>Staatused arvutatud 18.12.2026 09:20 EET järgi. "Vastutav asutus / kontakt" on Claude'i tõlgendus, mitte ametlik andmeväli</span>
+      <span>Staatused arvutatud 19.12.2026 09:05 EET järgi. "Vastutav asutus / kontakt" on Claude'i tõlgendus, mitte ametlik andmeväli</span>
     </footer>
   </div>
 </div>
@@ -261,7 +221,7 @@ cd(); setInterval(cd,1000);
 
 <script>
 // Vanade andmete hoiatus: arvutab brauser, et see ilmuks ka siis, kui käivitus lehte ei uuenda.
-const DATA_TIME = "2026-12-18T09:00:00+02:00";
+const DATA_TIME = "2026-12-19T08:45:00+02:00";
 function staleCheck(){
   const h = (Date.now() - new Date(DATA_TIME).getTime()) / 36e5;
   const el = document.getElementById("stale");
