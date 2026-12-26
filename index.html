@@ -64,12 +64,12 @@
 <header>
   <button class="themebtn" id="themeBtn" aria-label="Vaheta teemat">🌓</button>
   <h1>✈️ Virumaa NOTAM-id</h1>
-  <div class="meta">Staatused 25.12.2026 08:56 EET · andmed BRIEFING-20261225-39 (JSON ja HTML, 08:45 EET) · aim.eans.ee</div>
+  <div class="meta">Staatused 26.12.2026 09:35 EET · andmed BRIEFING-20261226-42 (JSON ja HTML, 09:30 EET) · aim.eans.ee</div>
 </header>
 
 <div class="warnbanner" id="stale" style="font-weight:700;border-width:2px" hidden></div>
 
-<div class="warnbanner">⚠ 26.12.2026 08:50 EET käivitusel ei õnnestunud EANS-i andmeid tuua (PROVENANCE_REQUIRED, JSON ja HTML). Allpool on 25.12.2026 08:45 EET seis (BRIEFING-20261225-39), mis ei pruugi enam kehtida. Kontrolli NOTAM-e aim.eans.ee lehelt.</div>
+<div class="warnbanner">ℹ Andmed 26.12.2026 09:30 EET briifingust BRIEFING-20261226-42 (JSON ja HTML sama identifikaator). HTML loeti täielikult (69 kirjet), JSON ainult osaliselt (24 kirjet verbatim). Virumaa komplekt on sama mis 25.12: Narva A/3665 on viimased kaks päeva. Hommikune tõrge (08:50) lahenes uuel katsel.</div>
 
 <div class="statsbar">
   <div class="stat"><div class="n">11</div><div class="l">Ida-Viru</div></div>
@@ -220,8 +220,8 @@
     </div>
     <details>
       <summary>Täpne ajagraafik (EET)</summary>
-      <div class="schedtext"><span class="today">25.12 15:00–20:00 (TÄNA)</span>
-26.–27.12 15:00–20:00</div>
+      <div class="schedtext"><span class="today">26.12 15:00–20:00 (TÄNA)</span>
+27.12 15:00–20:00 (viimane)</div>
     </details>
   </div>
 
@@ -263,7 +263,7 @@
 </main>
 
 <footer>
-  Allikad: aim.eans.ee NOTAM PIB JSON ja HTML (JSON ja HTML BRIEFING-20261225-39). Staatused arvutatud 25.12.2026 08:56 EET järgi. "Vastutav asutus / kontakt" on Claude'i tõlgendus NOTAM-i tekstist, mitte ametlik andmeväli — täpse info saamiseks helista teates toodud kontaktnumbrile.
+  Allikad: aim.eans.ee NOTAM PIB JSON ja HTML (JSON ja HTML BRIEFING-20261226-42). Staatused arvutatud 26.12.2026 09:35 EET järgi. "Vastutav asutus / kontakt" on Claude'i tõlgendus NOTAM-i tekstist, mitte ametlik andmeväli — täpse info saamiseks helista teates toodud kontaktnumbrile.
 </footer>
 
 <script>
@@ -291,7 +291,7 @@
 
 <script>
 // Vanade andmete hoiatus: arvutab brauser, et see ilmuks ka siis, kui käivitus lehte ei uuenda.
-const DATA_TIME = "2026-12-25T08:45:00+02:00";
+const DATA_TIME = "2026-12-26T09:30:00+02:00";
 function staleCheck(){
   const h = (Date.now() - new Date(DATA_TIME).getTime()) / 36e5;
   const el = document.getElementById("stale");

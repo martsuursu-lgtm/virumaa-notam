@@ -55,12 +55,12 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
     <header>
       <div>
         <h1>Virumaa Õhuruumi Kuvar</h1>
-        <div class="sub">Kehtivad NOTAM-id · staatused 25.12.2026 08:56 EET · andmed BRIEFING-20261225-39 (JSON ja HTML 08:45)</div>
+        <div class="sub">Kehtivad NOTAM-id · staatused 26.12.2026 09:35 EET · andmed BRIEFING-20261226-42 (JSON ja HTML 09:30)</div>
       </div>
       <div class="clock"><span id="clk">--:--:--</span><small id="dt">--</small></div>
     </header>
     <div class="alertline crit" id="stale" style="font-weight:600" hidden></div>
-    <div class="alertline warn">⚠ 26.12.2026 08:50 EET käivitusel ei õnnestunud EANS-i andmeid tuua (PROVENANCE_REQUIRED, JSON ja HTML). Allpool on 25.12.2026 08:45 EET seis (BRIEFING-20261225-39), mis ei pruugi enam kehtida. Kontrolli NOTAM-e aim.eans.ee lehelt.</div>
+    <div class="alertline warn">ℹ Andmed 26.12.2026 09:30 EET briifingust BRIEFING-20261226-42 (JSON ja HTML sama identifikaator). HTML loeti täielikult (69 kirjet), JSON ainult osaliselt (24 kirjet verbatim). Virumaa komplekt on sama mis 25.12: Narva A/3665 on viimased kaks päeva. Hommikune tõrge (08:50) lahenes uuel katsel.</div>
 
     <div class="lanes">
       <section class="lane">
@@ -109,7 +109,7 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
           <article class="card compact">
             <div class="top"><div><div class="area">Narva valgusshow (laser)</div><div class="num">A/3665/2026</div></div><span class="statuschip soon">algab täna 15:00</span></div>
             <div class="rows"><div class="row-item">SFC – FL490 (~0 – 14935 m, standardrõhk)</div><div class="row-item">19.–27.12.2026, iga päev 15:00–20:00</div><div class="row-item">Erasündmuse korraldaja, kontakt tekstis puudub</div></div>
-            <div class="schedblock"><span class="today">25.12 15:00–20:00 (TÄNA)</span><br>26.–27.12 15:00–20:00</div>
+            <div class="schedblock"><span class="today">26.12 15:00–20:00 (TÄNA)</span><br>27.12 15:00–20:00 (viimane)</div>
           </article>
         </div></div>
       </section>
@@ -153,7 +153,7 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
 
     <footer>
       <span>Automaatne värskendus 10 min · järgmine: <span id="cd">--:--</span></span>
-      <span>Staatused arvutatud 25.12.2026 08:56 EET järgi. "Vastutav asutus / kontakt" on Claude'i tõlgendus, mitte ametlik andmeväli</span>
+      <span>Staatused arvutatud 26.12.2026 09:35 EET järgi. "Vastutav asutus / kontakt" on Claude'i tõlgendus, mitte ametlik andmeväli</span>
     </footer>
   </div>
 </div>
@@ -211,7 +211,7 @@ cd(); setInterval(cd,1000);
 
 <script>
 // Vanade andmete hoiatus: arvutab brauser, et see ilmuks ka siis, kui käivitus lehte ei uuenda.
-const DATA_TIME = "2026-12-25T08:45:00+02:00";
+const DATA_TIME = "2026-12-26T09:30:00+02:00";
 function staleCheck(){
   const h = (Date.now() - new Date(DATA_TIME).getTime()) / 36e5;
   const el = document.getElementById("stale");
