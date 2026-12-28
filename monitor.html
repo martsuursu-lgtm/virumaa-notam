@@ -55,16 +55,16 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
     <header>
       <div>
         <h1>Virumaa Õhuruumi Kuvar</h1>
-        <div class="sub">Kehtivad NOTAM-id · staatused 27.12.2026 09:30 EET · andmed BRIEFING-20261227-41 (JSON 09:15)</div>
+        <div class="sub">Kehtivad NOTAM-id · staatused 28.12.2026 08:55 EET · andmed BRIEFING-20261228-39 (JSON 08:45)</div>
       </div>
       <div class="clock"><span id="clk">--:--:--</span><small id="dt">--</small></div>
     </header>
     <div class="alertline crit" id="stale" style="font-weight:600" hidden></div>
-    <div class="alertline warn">ℹ Andmed 27.12.2026 09:15 EET briifingust BRIEFING-20261227-41 (JSON, loetud täielikult, 58 kirjet). HTML-leht oli veel eilne (BRIEFING-20261226-42), seega ristkontroll ei ole tänase briifinguga tehtud. Virumaa komplekt on sama mis 26.12: Narva A/3665 viimane aken on täna 15:00–20:00. Hommikune tõrge (08:50) lahenes uuel katsel.</div>
+    <div class="alertline warn">ℹ Andmed 28.12.2026 08:45 EET briifingust BRIEFING-20261228-39 (JSON, loodud 06:45 UTC, ~5 min vana, 58 kirjet, osaliselt kokkuvõtte põhjal loetud). HTML-leht oli veel eilne (BRIEFING-20261227-55), seega ristkontroll ei ole tänase briifinguga tehtud. Virumaa komplekt: Narva A/3665 lõppes 27.12, muus osas sama mis eile.</div>
 
     <div class="lanes">
       <section class="lane">
-        <div class="lane-head"><h2>Ida-Virumaa</h2><span class="count">11</span></div>
+        <div class="lane-head"><h2>Ida-Virumaa</h2><span class="count">10</span></div>
         <div class="viewwin"><div class="stack" data-auto>
           <article class="card compact">
             <div class="top"><div><div class="area">Viru · EED26</div><div class="num">A/3406/2026</div></div><span class="statuschip">aktiivne kuni 21:59</span></div>
@@ -106,11 +106,6 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
             <div class="top"><div><div class="area">Kiviõli–Sonda kant · EER26214UA</div><div class="num">A/3432/2026</div></div><span class="statuschip">aktiivne</span></div>
             <div class="rows"><div class="row-item">SFC – 400 ft / 0 – 122 m AGL</div><div class="row-item">30.11.2026–01.03.2027 01:59</div><div class="row-item">Droonioperaator, +372 5697 6530</div></div>
           </article>
-          <article class="card compact">
-            <div class="top"><div><div class="area">Narva valgusshow (laser)</div><div class="num">A/3665/2026</div></div><span class="statuschip soon">algab täna 15:00</span></div>
-            <div class="rows"><div class="row-item">SFC – FL490 (~0 – 14935 m, standardrõhk)</div><div class="row-item">19.–27.12.2026, iga päev 15:00–20:00</div><div class="row-item">Erasündmuse korraldaja, kontakt tekstis puudub</div></div>
-            <div class="schedblock"><span class="today">27.12 15:00–20:00 (TÄNA, viimane aken)</span></div>
-          </article>
         </div></div>
       </section>
 
@@ -129,7 +124,7 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
         <div class="viewwin"><div class="stack" data-auto>
           <article class="card excluded compact">
             <div class="top"><div><div class="area">EER15D/E/F/G / EETSA20 / EED14 / EED8 / EED17 / EER2508 / EED25</div></div><span class="statuschip excluded">loomulikult lõppenud</span></div>
-            <div class="exc-reason">EER15D/E/F/G (A/3668-3671) lõppesid 24.12, EED14 (A/3575) 22.12 ja EED8 (A/3507) 21.12. EETSA20, EER2665, EED17, EER2508, EED25 ei esine täna JSON-is (loetud täielikult).</div>
+            <div class="exc-reason">EER15D/E/F/G (A/3668-3671) lõppesid 24.12, EED14 (A/3575) 22.12 ja EED8 (A/3507) 21.12, Narva A/3665 27.12 20:00. EETSA20, EER2665, EED17, EER2508, EED25 ei esine täna JSON-is (loetud täielikult).</div>
           </article>
           <article class="card excluded compact">
             <div class="top"><div><div class="area">EER2615</div><div class="num">A/3677/2026</div></div><span class="statuschip excluded">välja jäetud</span></div>
@@ -153,7 +148,7 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
 
     <footer>
       <span>Automaatne värskendus 10 min · järgmine: <span id="cd">--:--</span></span>
-      <span>Staatused arvutatud 27.12.2026 09:30 EET järgi (JSON BRIEFING-20261227-41). "Vastutav asutus / kontakt" on Claude'i tõlgendus, mitte ametlik andmeväli</span>
+      <span>Staatused arvutatud 28.12.2026 08:55 EET järgi (JSON BRIEFING-20261228-39). "Vastutav asutus / kontakt" on Claude'i tõlgendus, mitte ametlik andmeväli</span>
     </footer>
   </div>
 </div>
@@ -211,7 +206,7 @@ cd(); setInterval(cd,1000);
 
 <script>
 // Vanade andmete hoiatus: arvutab brauser, et see ilmuks ka siis, kui käivitus lehte ei uuenda.
-const DATA_TIME = "2026-12-27T09:15:00+02:00";
+const DATA_TIME = "2026-12-28T08:45:00+02:00";
 function staleCheck(){
   const h = (Date.now() - new Date(DATA_TIME).getTime()) / 36e5;
   const el = document.getElementById("stale");
