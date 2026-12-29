@@ -64,12 +64,12 @@
 <header>
   <button class="themebtn" id="themeBtn" aria-label="Vaheta teemat">🌓</button>
   <h1>✈️ Virumaa NOTAM-id</h1>
-  <div class="meta">Staatused 28.12.2026 08:55 EET · andmed BRIEFING-20261228-39 (JSON, 08:45 EET) · aim.eans.ee</div>
+  <div class="meta">Staatused 29.12.2026 09:02 EET · andmed BRIEFING-20261229-39 (JSON ja HTML, 08:45 EET) · aim.eans.ee</div>
 </header>
 
 <div class="warnbanner" id="stale" style="font-weight:700;border-width:2px" hidden></div>
 
-<div class="warnbanner">⚠ 29.12.2026 08:50 EET käivitusel EI SAADUD värskeid andmeid: EANS-i JSON ja HTML päringud nurjusid (PROVENANCE_REQUIRED). Allpool on 28.12.2026 08:45 EET seis, mis võib olla aegunud. Kontrolli aim.eans.ee lehelt.</div>
+<div class="warnbanner">ℹ Andmed 29.12.2026 08:45 EET briifingust BRIEFING-20261229-39 (JSON ja HTML, loodud 06:45 UTC, mõlemad ~62 kirjet, osaliselt kokkuvõtte põhjal loetud). Virumaa komplekt on sama mis eile (Ida-Viru 10, Lääne-Viru 1, üldised 5).</div>
 
 <div class="statsbar">
   <div class="stat"><div class="n">10</div><div class="l">Ida-Viru</div></div>
@@ -233,7 +233,7 @@
 </main>
 
 <footer>
-  Allikad: aim.eans.ee NOTAM PIB JSON ja HTML (JSON BRIEFING-20261228-39, HTML eilne -55). Staatused arvutatud 28.12.2026 08:55 EET järgi. "Vastutav asutus / kontakt" on Claude'i tõlgendus NOTAM-i tekstist, mitte ametlik andmeväli — täpse info saamiseks helista teates toodud kontaktnumbrile.
+  Allikad: aim.eans.ee NOTAM PIB JSON ja HTML (JSON BRIEFING-20261229-39, HTML sama). Staatused arvutatud 29.12.2026 09:02 EET järgi. "Vastutav asutus / kontakt" on Claude'i tõlgendus NOTAM-i tekstist, mitte ametlik andmeväli — täpse info saamiseks helista teates toodud kontaktnumbrile.
 </footer>
 
 <script>
@@ -261,7 +261,7 @@
 
 <script>
 // Vanade andmete hoiatus: arvutab brauser, et see ilmuks ka siis, kui käivitus lehte ei uuenda.
-const DATA_TIME = "2026-12-28T08:45:00+02:00";
+const DATA_TIME = "2026-12-29T08:45:00+02:00";
 function staleCheck(){
   const h = (Date.now() - new Date(DATA_TIME).getTime()) / 36e5;
   const el = document.getElementById("stale");

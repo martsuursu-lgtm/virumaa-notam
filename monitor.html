@@ -55,12 +55,12 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
     <header>
       <div>
         <h1>Virumaa Õhuruumi Kuvar</h1>
-        <div class="sub">Kehtivad NOTAM-id · staatused 28.12.2026 08:55 EET · andmed BRIEFING-20261228-39 (JSON 08:45)</div>
+        <div class="sub">Kehtivad NOTAM-id · staatused 29.12.2026 09:02 EET · andmed BRIEFING-20261229-39 (JSON ja HTML 08:45)</div>
       </div>
       <div class="clock"><span id="clk">--:--:--</span><small id="dt">--</small></div>
     </header>
     <div class="alertline crit" id="stale" style="font-weight:600" hidden></div>
-    <div class="alertline warn">⚠ 29.12.2026 08:50 EET käivitusel EI SAADUD värskeid andmeid: EANS-i JSON ja HTML päringud nurjusid (PROVENANCE_REQUIRED). Allpool on 28.12.2026 08:45 EET seis, mis võib olla aegunud. Kontrolli aim.eans.ee lehelt.</div>
+    <div class="alertline warn">ℹ Andmed 29.12.2026 08:45 EET briifingust BRIEFING-20261229-39 (JSON ja HTML, loodud 06:45 UTC, mõlemad ~62 kirjet, osaliselt kokkuvõtte põhjal loetud). Virumaa komplekt on sama mis eile (Ida-Viru 10, Lääne-Viru 1, üldised 5).</div>
 
     <div class="lanes">
       <section class="lane">
@@ -148,7 +148,7 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
 
     <footer>
       <span>Automaatne värskendus 10 min · järgmine: <span id="cd">--:--</span></span>
-      <span>Staatused arvutatud 28.12.2026 08:55 EET järgi (JSON BRIEFING-20261228-39). "Vastutav asutus / kontakt" on Claude'i tõlgendus, mitte ametlik andmeväli</span>
+      <span>Staatused arvutatud 29.12.2026 09:02 EET järgi (JSON BRIEFING-20261229-39). "Vastutav asutus / kontakt" on Claude'i tõlgendus, mitte ametlik andmeväli</span>
     </footer>
   </div>
 </div>
@@ -206,7 +206,7 @@ cd(); setInterval(cd,1000);
 
 <script>
 // Vanade andmete hoiatus: arvutab brauser, et see ilmuks ka siis, kui käivitus lehte ei uuenda.
-const DATA_TIME = "2026-12-28T08:45:00+02:00";
+const DATA_TIME = "2026-12-29T08:45:00+02:00";
 function staleCheck(){
   const h = (Date.now() - new Date(DATA_TIME).getTime()) / 36e5;
   const el = document.getElementById("stale");
