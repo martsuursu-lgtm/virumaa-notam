@@ -55,27 +55,31 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
     <header>
       <div>
         <h1>Virumaa Õhuruumi Kuvar</h1>
-        <div class="sub">Kehtivad NOTAM-id · staatused 30.12.2026 09:40 EET · andmed BRIEFING-20261230-42 (JSON ja HTML 09:30)</div>
+        <div class="sub">Kehtivad NOTAM-id · staatused 31.12.2026 09:45 EET · andmed BRIEFING-20261231-42 (JSON ja HTML 09:30)</div>
       </div>
       <div class="clock"><span id="clk">--:--:--</span><small id="dt">--</small></div>
     </header>
     <div class="alertline crit" id="stale" style="font-weight:600" hidden></div>
-    <div class="alertline warn">⚠ HOIATUS 31.12.2026 08:50 EET: NOTAM-andmeid ei saadud (allika lugemisluba ei saanud vastust). Näidatud on 30.12.2026 09:30 EET seis (BRIEFING-20261230-42), see võib olla aegunud. Kontrolli NOTAM-e aim.eans.ee lehelt.</div>
+    <div class="alertline warn">ℹ Andmed 31.12.2026 09:30 EET briifingust BRIEFING-20261231-42 (JSON ja HTML, 07:30 UTC). Osaliselt kokkuvõtte põhine, "vajab kontrolli" kirjed vajavad kinnitust.</div>
 
     <div class="lanes">
       <section class="lane">
-        <div class="lane-head"><h2>Ida-Virumaa</h2><span class="count">10</span></div>
+        <div class="lane-head"><h2>Ida-Virumaa</h2><span class="count">12</span></div>
         <div class="viewwin"><div class="stack" data-auto>
-          <article class="card compact">
-            <div class="top"><div><div class="area">Viru · EED26</div><div class="num">A/3406/2026</div></div><span class="statuschip">aktiivne kuni 21:59</span></div>
+          <article class="card compact end">
+            <div class="top"><div><div class="area">EED26 (Viru)</div><div class="num">A/3406/2026</div></div><span class="statuschip end">lõpeb täna 21:59</span></div>
             <div class="rows"><div class="row-item">SFC – 1700 ft / 0 – 518 m AMSL</div><div class="row-item">01.–31.12.2026, iga päev 08:00–21:59</div><div class="row-item">Kaitsevägi, kontakt tekstis puudub</div></div>
           </article>
+          <article class="card compact soon">
+            <div class="top"><div><div class="area">EED26 (Viru), jaanuar</div><div class="num">A/3685/2026</div></div><span class="statuschip soon">algab 01.01.2027 08:00</span></div>
+            <div class="rows"><div class="row-item">SFC – 1700 ft / 0 – 518 m AMSL</div><div class="row-item">01.–31.01.2027, iga päev 08:00–21:59 (UTC 06:00–19:59, kokkuvõttest)</div><div class="row-item">Kaitsevägi, kontakt tekstis puudub</div></div>
+          </article>
           <article class="card compact">
-            <div class="top"><div><div class="area">Kiviõli tuhamäed · EED2519B</div><div class="num">A/3719/2026</div></div><span class="statuschip">aktiivne</span></div>
+            <div class="top"><div><div class="area">EED2519B, Kiviõli tuhamägede slackline</div><div class="num">A/3719/2026</div></div><span class="statuschip">aktiivne</span></div>
             <div class="rows"><div class="row-item">SFC – 450 ft / 0 – 137 m AGL</div><div class="row-item">29.12.2026 12:26 – 30.03.2027 13:00 (EEST)</div><div class="row-item">Erasündmuse korraldaja, kontakt tekstis puudub</div></div>
           </article>
           <article class="card compact">
-            <div class="top"><div><div class="area">Kiviõli–Sonda kant · EER26128UA</div><div class="num">A/3114/2026</div></div><span class="statuschip">aktiivne kuni 20:00</span></div>
+            <div class="top"><div><div class="area">EER26128UA, Kiviõli–Sonda kant</div><div class="num">A/3114/2026</div></div><span class="statuschip">aktiivne kuni 20:00</span></div>
             <div class="rows"><div class="row-item">SFC – 400 ft / 0 – 122 m AGL</div><div class="row-item">25.10.2026–24.01.2027, iga päev 08:00–20:00</div><div class="row-item">Droonioperaator, +372 5340 0535</div></div>
           </article>
           <article class="card compact">
@@ -83,11 +87,11 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
             <div class="rows"><div class="row-item">SFC – 1000 ft / 0 – 305 m AGL</div><div class="row-item">08.10.2026–09.01.2027 01:59</div><div class="row-item">Haldaja tekstis täpsustamata, +372 717 3701</div></div>
           </article>
           <article class="card compact">
-            <div class="top"><div><div class="area">EER2509B (PPA)</div><div class="num">A/3690/2026</div></div><span class="statuschip">aktiivne</span></div>
-            <div class="rows"><div class="row-item">SFC – 3500 ft / 0 – 1067 m AMSL (Q-realt)</div><div class="row-item">23.12.2026–04.03.2027 23:59</div><div class="row-item">Politsei- ja Piirivalveamet (PPA), +372 5382 3704</div></div>
+            <div class="top"><div><div class="area">EER2509B, PPA droonikoridor</div><div class="num">A/3690/2026</div></div><span class="statuschip">aktiivne</span></div>
+            <div class="rows"><div class="row-item">SFC – 3500 ft / 0 – 1067 m AMSL</div><div class="row-item">23.12.2026–04.03.2027 23:59</div><div class="row-item">Politsei- ja Piirivalveamet (PPA), +372 5382 3704</div></div>
           </article>
           <article class="card compact">
-            <div class="top"><div><div class="area">Viru (KM objekt) · EER2674</div><div class="num">A/3471/2026</div></div><span class="statuschip">aktiivne</span></div>
+            <div class="top"><div><div class="area">EER2674, Kaitseministeeriumi objekt</div><div class="num">A/3471/2026</div></div><span class="statuschip">aktiivne</span></div>
             <div class="rows"><div class="row-item">SFC – 2200 ft / 0 – 671 m AMSL</div><div class="row-item">04.12.2026–05.03.2027 01:59</div><div class="row-item">Kaitsevägi, e-post LENNULUBA(AT)MIL.EE, luba 5 tööpäeva ette</div></div>
           </article>
           <article class="card compact">
@@ -106,15 +110,27 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
             <div class="top"><div><div class="area">Kiviõli–Sonda kant · EER26214UA</div><div class="num">A/3432/2026</div></div><span class="statuschip">aktiivne</span></div>
             <div class="rows"><div class="row-item">SFC – 400 ft / 0 – 122 m AGL</div><div class="row-item">30.11.2026–01.03.2027 01:59</div><div class="row-item">Droonioperaator, +372 5697 6530</div></div>
           </article>
+          <article class="card compact chk">
+            <div class="top"><div><div class="area">EER27001UA, Narva kant ★uus</div><div class="num">A/3661/2026</div></div><span class="statuschip chk">algab 01.01.2027 00:00 · vajab kontrolli</span></div>
+            <div class="rows"><div class="row-item">SFC – 500 ft / 0 – 152 m AGL</div><div class="row-item">01.01.2027 00:00 – 01.04.2027 01:00 (EEST)</div><div class="row-item">Droonioperaator, kontakt kontrollimata (tekst loetud vaid kokkuvõttest)</div></div>
+          </article>
         </div></div>
       </section>
 
       <section class="lane">
-        <div class="lane-head"><h2>Lääne-Virumaa</h2><span class="count">1</span></div>
+        <div class="lane-head"><h2>Lääne-Virumaa</h2><span class="count">3</span></div>
         <div class="viewwin"><div class="stack" data-auto>
-          <article class="card compact">
-            <div class="top"><div><div class="area">EED13 (Tapa 1)</div><div class="num">A/3405/2026</div></div><span class="statuschip">aktiivne kuni 21:59</span></div>
+          <article class="card compact end">
+            <div class="top"><div><div class="area">EED13 (Tapa 1)</div><div class="num">A/3405/2026</div></div><span class="statuschip end">lõpeb täna 21:59</span></div>
             <div class="rows"><div class="row-item">SFC – 2400 ft / 0 – 732 m AMSL</div><div class="row-item">01.–31.12.2026, iga päev 08:00–21:59</div><div class="row-item">Kaitsevägi, +372 5326 4560 (tuletatud)</div></div>
+          </article>
+          <article class="card compact soon">
+            <div class="top"><div><div class="area">EED13 (Tapa 1), jaanuar</div><div class="num">A/3684/2026</div></div><span class="statuschip soon">algab 01.01.2027 08:00</span></div>
+            <div class="rows"><div class="row-item">SFC – 2400 ft / 0 – 732 m AMSL</div><div class="row-item">01.–31.01.2027, iga päev 08:00–21:59 (UTC 06:00–19:59, kokkuvõttest)</div><div class="row-item">Kaitsevägi, +372 5326 4560 (tuletatud)</div></div>
+          </article>
+          <article class="card compact chk">
+            <div class="top"><div><div class="area">Väike-Maarja/Rakke kant (EER2508?) · AIP SUP 02/2027 trigger</div><div class="num">A/3730/2026</div></div><span class="statuschip chk">algab 01.01.2027 02:00 · vajab kontrolli</span></div>
+            <div class="rows"><div class="row-item">SFC – 5000 ft / 0 – 1524 m AMSL</div><div class="row-item">01.01.2027 02:00 – 14.01.2027 01:59</div><div class="row-item">Teksti sisu ja kontakt kontrollimata, seos EER2508-ga on koordinaadipõhine tuletus (5855N02625E, 15 NM)</div></div>
           </article>
         </div></div>
       </section>
@@ -124,7 +140,7 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
         <div class="viewwin"><div class="stack" data-auto>
           <article class="card excluded compact">
             <div class="top"><div><div class="area">EER15D/E/F/G / EETSA20 / EED14 / EED8 / EED17 / EER2508 / EED25</div></div><span class="statuschip excluded">loomulikult lõppenud</span></div>
-            <div class="exc-reason">EER15D/E/F/G (A/3668-3671) lõppesid 24.12, EED14 (A/3575) 22.12 ja EED8 (A/3507) 21.12, Narva A/3665 27.12 20:00. EETSA20, EER2665, EED17, EER2508, EED25 ei esine täna JSON-is (loetud täielikult).</div>
+            <div class="exc-reason">EER15D/E/F/G (A/3668-3671) lõppesid 24.12, EED14 (A/3575) 22.12 ja EED8 (A/3507) 21.12, Narva A/3665 27.12 20:00. EETSA20, EER2665, EED17, EER2508, EED25 ei esine täna kummaski allikas.</div>
           </article>
           <article class="card excluded compact">
             <div class="top"><div><div class="area">EER2615</div><div class="num">A/3677/2026</div></div><span class="statuschip excluded">välja jäetud</span></div>
@@ -148,7 +164,7 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
 
     <footer>
       <span>Automaatne värskendus 10 min · järgmine: <span id="cd">--:--</span></span>
-      <span>Staatused arvutatud 30.12.2026 09:40 EET järgi (JSON BRIEFING-20261230-42). "Vastutav asutus / kontakt" on Claude'i tõlgendus, mitte ametlik andmeväli</span>
+      <span>Staatused arvutatud 31.12.2026 09:45 EET järgi (BRIEFING-20261231-42). "Vastutav asutus / kontakt" on Claude'i tõlgendus, mitte ametlik andmeväli</span>
     </footer>
   </div>
 </div>
@@ -206,7 +222,7 @@ cd(); setInterval(cd,1000);
 
 <script>
 // Vanade andmete hoiatus: arvutab brauser, et see ilmuks ka siis, kui käivitus lehte ei uuenda.
-const DATA_TIME = "2026-12-30T09:30:00+02:00";
+const DATA_TIME = "2026-12-31T09:30:00+02:00";
 function staleCheck(){
   const h = (Date.now() - new Date(DATA_TIME).getTime()) / 36e5;
   const el = document.getElementById("stale");
