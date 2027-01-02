@@ -64,12 +64,12 @@
 <header>
   <button class="themebtn" id="themeBtn" aria-label="Vaheta teemat">🌓</button>
   <h1>✈️ Virumaa NOTAM-id</h1>
-  <div class="meta">Staatused 01.01.2027 09:45 EET · andmed BRIEFING-20270101-42 (JSON ja HTML, 09:30 EET) · aim.eans.ee</div>
+  <div class="meta">Staatused 02.01.2027 10:10 EET · andmed BRIEFING-20270102-44 (JSON, 10:00 EET) · aim.eans.ee</div>
 </header>
 
 <div class="warnbanner" id="stale" style="font-weight:700;border-width:2px" hidden></div>
 
-<div class="warnbanner">⚠ 02.01.2027 08:50 EET ajastatud käivitus ei saanud uusi andmeid (WebFetch PROVENANCE_REQUIRED, JSON ja HTML). Sisu on 01.01.2027 09:30 EET seisuga (BRIEFING-20270101-42), staatused ja kehtivused võivad olla aegunud. Kontrolli NOTAM-e aim.eans.ee lehelt.</div>
+<div class="warnbanner">ℹ Andmed 02.01.2027 10:00 EET briifingust BRIEFING-20270102-44 (JSON, loodud 08:00 UTC). HTML-leht andis ainult eilse koopia (BRIEFING-20270101-92), seega ristkontroll ei ole tänase briifinguga tehtud. Virumaa komplekt on sama mis 01.01. A/3730 kehtib kuni 15.01.2027 01:59 (varem ekslikult 14.01), selle tekst ja kontakt vajavad kontrolli.</div>
 
 <div class="statsbar">
   <div class="stat"><div class="n">11</div><div class="l">Ida-Viru</div></div>
@@ -241,7 +241,7 @@
     </div>
     <div class="rows">
       <div class="row-item"><span class="k">Kõrgus</span><span class="v">SFC – 5000 ft / 0 – 1524 m AMSL</span></div>
-      <div class="row-item"><span class="k">Kehtivus</span><span class="v">01.01.2027 02:00 – 14.01.2027 01:59</span></div>
+      <div class="row-item"><span class="k">Kehtivus</span><span class="v">01.01.2027 02:00 – 15.01.2027 01:59</span></div>
       <div class="row-item"><span class="k">Kontakt</span><span class="v">Teksti sisu ja kontakt kontrollimata, seos EER2508-ga on koordinaadipõhine tuletus (5855N02625E, 15 NM)</span></div>
     </div>
   </div>
@@ -271,7 +271,7 @@
 </main>
 
 <footer>
-  Allikad: aim.eans.ee NOTAM PIB JSON ja HTML (mõlemad BRIEFING-20270101-42). Staatused arvutatud 01.01.2027 09:45 EET järgi. "Vastutav asutus / kontakt" on Claude'i tõlgendus NOTAM-i tekstist, mitte ametlik andmeväli — täpse info saamiseks helista teates toodud kontaktnumbrile.
+  Allikad: aim.eans.ee NOTAM PIB JSON ja HTML (JSON BRIEFING-20270102-44, HTML ainult eilne koopia). Staatused arvutatud 02.01.2027 10:10 EET järgi. "Vastutav asutus / kontakt" on Claude'i tõlgendus NOTAM-i tekstist, mitte ametlik andmeväli — täpse info saamiseks helista teates toodud kontaktnumbrile.
 </footer>
 
 <script>
@@ -299,7 +299,7 @@
 
 <script>
 // Vanade andmete hoiatus: arvutab brauser, et see ilmuks ka siis, kui käivitus lehte ei uuenda.
-const DATA_TIME = "2027-01-01T09:30:00+02:00";
+const DATA_TIME = "2027-01-02T10:00:00+02:00";
 function staleCheck(){
   const h = (Date.now() - new Date(DATA_TIME).getTime()) / 36e5;
   const el = document.getElementById("stale");

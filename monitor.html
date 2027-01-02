@@ -55,12 +55,12 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
     <header>
       <div>
         <h1>Virumaa Õhuruumi Kuvar</h1>
-        <div class="sub">Kehtivad NOTAM-id · staatused 01.01.2027 09:45 EET · andmed BRIEFING-20270101-42 (JSON ja HTML 09:30)</div>
+        <div class="sub">Kehtivad NOTAM-id · staatused 02.01.2027 10:10 EET · andmed BRIEFING-20270102-44 (JSON 10:00)</div>
       </div>
       <div class="clock"><span id="clk">--:--:--</span><small id="dt">--</small></div>
     </header>
     <div class="alertline crit" id="stale" style="font-weight:600" hidden></div>
-    <div class="alertline warn">⚠ 02.01.2027 08:50 EET ajastatud käivitus ei saanud uusi andmeid (WebFetch PROVENANCE_REQUIRED, JSON ja HTML). Sisu on 01.01.2027 09:30 EET seisuga (BRIEFING-20270101-42), staatused ja kehtivused võivad olla aegunud. Kontrolli NOTAM-e aim.eans.ee lehelt.</div>
+    <div class="alertline warn">ℹ Andmed 02.01.2027 10:00 EET briifingust BRIEFING-20270102-44 (JSON, loodud 08:00 UTC). HTML-leht andis ainult eilse koopia (BRIEFING-20270101-92), seega ristkontroll ei ole tänase briifinguga tehtud. Virumaa komplekt on sama mis 01.01. A/3730 kehtib kuni 15.01.2027 01:59 (varem ekslikult 14.01), selle tekst ja kontakt vajavad kontrolli.</div>
 
     <div class="lanes">
       <section class="lane">
@@ -122,7 +122,7 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
           </article>
           <article class="card compact chk">
             <div class="top"><div><div class="area">Väike-Maarja/Rakke kant (EER2508?) · AIP SUP 02/2027 trigger</div><div class="num">A/3730/2026</div></div><span class="statuschip chk">aktiivne · vajab kontrolli</span></div>
-            <div class="rows"><div class="row-item">SFC – 5000 ft / 0 – 1524 m AMSL</div><div class="row-item">01.01.2027 02:00 – 14.01.2027 01:59</div><div class="row-item">Teksti sisu ja kontakt kontrollimata, seos EER2508-ga on koordinaadipõhine tuletus (5855N02625E, 15 NM)</div></div>
+            <div class="rows"><div class="row-item">SFC – 5000 ft / 0 – 1524 m AMSL</div><div class="row-item">01.01.2027 02:00 – 15.01.2027 01:59</div><div class="row-item">Teksti sisu ja kontakt kontrollimata, seos EER2508-ga on koordinaadipõhine tuletus (5855N02625E, 15 NM)</div></div>
           </article>
         </div></div>
       </section>
@@ -156,7 +156,7 @@ footer{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",mo
 
     <footer>
       <span>Automaatne värskendus 10 min · järgmine: <span id="cd">--:--</span></span>
-      <span>Staatused arvutatud 01.01.2027 09:45 EET järgi (BRIEFING-20270101-42). "Vastutav asutus / kontakt" on Claude'i tõlgendus, mitte ametlik andmeväli</span>
+      <span>Staatused arvutatud 02.01.2027 10:10 EET järgi (BRIEFING-20270102-44). "Vastutav asutus / kontakt" on Claude'i tõlgendus, mitte ametlik andmeväli</span>
     </footer>
   </div>
 </div>
@@ -214,7 +214,7 @@ cd(); setInterval(cd,1000);
 
 <script>
 // Vanade andmete hoiatus: arvutab brauser, et see ilmuks ka siis, kui käivitus lehte ei uuenda.
-const DATA_TIME = "2027-01-01T09:30:00+02:00";
+const DATA_TIME = "2027-01-02T10:00:00+02:00";
 function staleCheck(){
   const h = (Date.now() - new Date(DATA_TIME).getTime()) / 36e5;
   const el = document.getElementById("stale");
